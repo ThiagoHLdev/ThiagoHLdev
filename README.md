@@ -30,7 +30,7 @@
 
 ## 📫 Como me encontrar  
 🔗 [LinkedIn](https://www.linkedin.com/in/thiago-henrique-leite-852075388/)  
-📧 thiagohenriqueleite@email.com  
+📧 @thiago_leite77
 ## Hi there 👋
 
 <!--
